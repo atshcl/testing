@@ -1,0 +1,110 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-web1-dev-37c35-authRole",
+      "UnauthRoleArn": "arn:aws:iam::242332171354:role/amplify-web1-dev-37c35-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::242332171354:role/amplify-web1-dev-37c35-authRole",
+      "Region": "us-west-2",
+      "DeploymentBucketName": "amplify-web1-dev-37c35-deployment",
+      "UnauthRoleName": "amplify-web1-dev-37c35-unauthRole",
+      "StackName": "amplify-web1-dev-37c35",
+      "StackId": "arn:aws:cloudformation:us-west-2:242332171354:stack/amplify-web1-dev-37c35/49d851c0-d0ef-11f0-ad67-06bc90d546e9",
+      "AmplifyAppId": "d37cy94yig2ilh"
+    },
+    "categories": {
+      "auth": {
+        "web186e8add1": {},
+        "web16589993a6589993a": {},
+        "userPoolGroups": {}
+      },
+      "api": {
+        "web1": {}
+      }
+    }
+  },
+  "sit": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-web1-sit-be13b-authRole",
+      "UnauthRoleArn": "arn:aws:iam::242332171354:role/amplify-web1-sit-be13b-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::242332171354:role/amplify-web1-sit-be13b-authRole",
+      "Region": "us-west-2",
+      "DeploymentBucketName": "amplify-web1-sit-be13b-deployment",
+      "UnauthRoleName": "amplify-web1-sit-be13b-unauthRole",
+      "StackName": "amplify-web1-sit-be13b",
+      "StackId": "arn:aws:cloudformation:us-west-2:242332171354:stack/amplify-web1-sit-be13b/845ca4e0-d0fe-11f0-9fd3-063448914731",
+      "AmplifyAppId": "d37cy94yig2ilh"
+    },
+    "categories": {
+      "auth": {
+        "web16589993a6589993a": {},
+        "userPoolGroups": {}
+      }
+    }
+  },
+  "test": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-web1-test-145dc-authRole",
+      "UnauthRoleArn": "arn:aws:iam::242332171354:role/amplify-web1-test-145dc-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::242332171354:role/amplify-web1-test-145dc-authRole",
+      "Region": "us-west-2",
+      "DeploymentBucketName": "amplify-web1-test-145dc-deployment",
+      "UnauthRoleName": "amplify-web1-test-145dc-unauthRole",
+      "StackName": "amplify-web1-test-145dc",
+      "StackId": "arn:aws:cloudformation:us-west-2:242332171354:stack/amplify-web1-test-145dc/78cb95f0-d112-11f0-b0f7-0268aeeba8f3",
+      "AmplifyAppId": "d37cy94yig2ilh"
+    },
+    "categories": {
+      "auth": {
+        "web16589993a6589993a": {},
+        "userPoolGroups": {}
+      },
+      "api": {
+        "web1": {}
+      }
+    }
+  },
+  "testfour": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-web1-testfour-ab273-authRole",
+      "UnauthRoleArn": "arn:aws:iam::242332171354:role/amplify-web1-testfour-ab273-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::242332171354:role/amplify-web1-testfour-ab273-authRole",
+      "Region": "us-east-2",
+      "DeploymentBucketName": "amplify-web1-testfour-ab273-deployment",
+      "UnauthRoleName": "amplify-web1-testfour-ab273-unauthRole",
+      "StackName": "amplify-web1-testfour-ab273",
+      "StackId": "arn:aws:cloudformation:us-east-2:242332171354:stack/amplify-web1-testfour-ab273/40a8d450-d115-11f0-995c-06a52ab46a29",
+      "AmplifyAppId": "dh7xx9tozkhga"
+    },
+    "categories": {
+      "auth": {
+        "web16589993a6589993a": {},
+        "userPoolGroups": {}
+      },
+      "api": {
+        "web1": {}
+      }
+    }
+  },
+  "testfive": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-web1-testfive-0e62f-authRole",
+      "UnauthRoleArn": "arn:aws:iam::242332171354:role/amplify-web1-testfive-0e62f-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::242332171354:role/amplify-web1-testfive-0e62f-authRole",
+      "Region": "us-west-2",
+      "DeploymentBucketName": "amplify-web1-testfive-0e62f-deployment",
+      "UnauthRoleName": "amplify-web1-testfive-0e62f-unauthRole",
+      "StackName": "amplify-web1-testfive-0e62f",
+      "StackId": "arn:aws:cloudformation:us-west-2:242332171354:stack/amplify-web1-testfive-0e62f/2efc8740-d117-11f0-961c-063731229b43",
+      "AmplifyAppId": "d37cy94yig2ilh"
+    },
+    "categories": {
+      "auth": {
+        "web16589993a6589993a": {},
+        "userPoolGroups": {}
+      },
+      "api": {
+        "web1": {}
+      }
+    }
+  }
+}

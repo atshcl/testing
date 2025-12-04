@@ -6,9 +6,9 @@ function App() {
   const auth = useAuth();
 
   const signOutRedirect = () => {
-    const clientId = "4t7v286u55isj9rk6eivj3kk5h";
+    const clientId = "1p8156ttrpiqls3ak16fuk2jhp";
     const logoutUri = "<logout uri>";
-    const cognitoDomain = "https://us-east-2jmt1nj4id.auth.us-east-2.amazoncognito.com";
+    const cognitoDomain = "https://us-west-2gbqvf1bna.auth.us-west-2.amazoncognito.com";
     window.location.href = `${cognitoDomain}/logout?client_id=${clientId}&logout_uri=${encodeURIComponent(logoutUri)}`;
   };
 
